@@ -9,20 +9,27 @@
 >> 22번핀에 LED의 +극과 저항을 연결하고, GND핀에 LED의 -극을 연결한다.
 
 
-_****2. Arduino IDE에 코드입력****_
+
+
+# _**2. Arduino IDE에 코드입력**_
 
 ![캡처](https://user-images.githubusercontent.com/69431814/227141466-d0d649f7-e3c2-42ee-b94a-b39837338975.JPG)
 
 
-_****3. 업로딩****_
+
+
+# _**3. 업로딩**_
 
 IDE상단 -> 버튼을 눌러 업로딩한다.
 >> 하단에 Connecting... 이 뜰 때, esp32의 Boot버튼을 2-3초간 누른다.
 
 
-_****4. 실행확인****_
+
+
+# _**4. 실행확인**_
 
 https://user-images.githubusercontent.com/69431814/227142011-d3038c80-3791-4c42-ae45-1c803d9cbbe4.mp4
+
 
 연결한 LED가 점멸한는 모습을 확인한다.
 
