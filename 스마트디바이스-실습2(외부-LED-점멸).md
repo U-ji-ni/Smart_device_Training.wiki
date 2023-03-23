@@ -1,6 +1,6 @@
 <23.03.17>
 
-**_1. 회로연결_**
+# **_1. 회로연결_**
 
 ![KakaoTalk_20230319_184813389](https://user-images.githubusercontent.com/69431814/227138827-e96facc9-425b-4d69-8080-d6bf13ee5204.jpg)
 ![KakaoTalk_20230319_184813389_01](https://user-images.githubusercontent.com/69431814/227138853-24ca4590-db34-4cfb-aec0-b58cefc5323b.jpg)
