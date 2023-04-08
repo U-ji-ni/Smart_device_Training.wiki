@@ -55,5 +55,7 @@ _**아두이노 통합개발환경, Arduino IDE를 사용한다.**_ <br>
 ***
 
 ## 실행모습
-https://user-images.githubusercontent.com/69431814/224248376-9c0cd4d4-92e9-4bb7-bb5b-7c7c484f35e7.mp4
+https://user-images.githubusercontent.com/69431814/230714804-f09d9990-e0f0-4c0d-a0c7-a0cea77e1871.mp4
+
+
 
