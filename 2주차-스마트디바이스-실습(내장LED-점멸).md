@@ -2,6 +2,8 @@
 # _**1. 실습소개**_
 
 ## esp32란?
+![다운로드](https://user-images.githubusercontent.com/69431814/230707018-c5e30206-7b4e-4b15-9a19-1830b79348f9.jpg) ![160009839_3936223663109185_7553417845031703161_n](https://user-images.githubusercontent.com/69431814/230707021-6f4978a4-bbbc-4fe7-8632-f1c899e3e37f.jpg)
+
 ESP32는 중국 ESPressif Systems라는 회사에서 ESP8266이 인기를 얻고나서 후속작으로 내놓은 상위 기종으로 WIFI뿐만 아니라 Bluetooth 4.2도 기본으로 지원하고 처리속도도 빨라 졌다. 무엇 보다도 ESP8266에서 부족했던 범용 입출력 핀이 대폭 늘어 나서 활용범위가 커진 것이 장점이다. 또 전력소비가 적고 내구도도 높다.
 
 ## esp32 개발환경
