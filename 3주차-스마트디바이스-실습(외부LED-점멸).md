@@ -2,9 +2,10 @@
    
 # _**1. 실습소개**_ <br>
 
-## 2LED란?
-![Led1](https://user-images.githubusercontent.com/69431814/231728923-5e561810-5330-4cb7-9ed5-9d5ef923744f.jpg) <br>
-![Led2](https://user-images.githubusercontent.com/69431814/231728984-d098b851-3347-460b-9e15-56a79180d486.jpg) <br><br>
+## LED란?
+![Led1](https://user-images.githubusercontent.com/69431814/231728923-5e561810-5330-4cb7-9ed5-9d5ef923744f.jpg)
+<img src = "https://user-images.githubusercontent.com/69431814/231739281-f672cf96-1c25-499e-961f-6026bc1941ef.jpg" width="560" height="420"> <br><br>
+
 
 LED(Light Emitting Diode)는 우리 말로는 ‘발광다이오드’라고 표기하며, 전류를 가하면 빛을 발하는 반도체 소자이다. 기본적으로 LED는 양(+)의 전기적 성질을 가진 p형 반도체와 음(-)의 전기적 성질을 지닌 n형 반도체의 이종접합 구조를 가진다. 전자(electron)가 많아 음의 성격을 띤 n형 반도체와 전자의 반대 개념인 정공(hole)이 많아 양의 성격을 띤 p형 반도체가 얇은 층 형태로 붙어 있는데, 순방향으로 전압을 가하면, 수 볼트의 전압으로 전류가 흘러 발광하게 된다. 즉, n층의 전자가 p층으로 이동해 정공과 결합하면서 에너지를 발산하는 것인데, 이 때 에너지는 주로 열이나 빛의 형태로 방출되며, 빛의 형태로 발산하는 것이 바로 LED이다. LED의 가장 큰 특징은 바로 ‘고효율, 저전력, 장수명’이다. <br><br>
 
@@ -13,10 +14,10 @@ LED(Light Emitting Diode)는 우리 말로는 ‘발광다이오드’라고 표
 ## 회로연결
 ![캡처](https://user-images.githubusercontent.com/69431814/231729137-94aa8f8c-e6dd-4e7b-b5c4-833e614ff51e.JPG) <br>
 >  **사진과 같이 회로연결** <br><br>
-
-![스마트디바이스0317_1](https://user-images.githubusercontent.com/69431814/231729926-d9554534-a353-4a66-bf5b-2f2a58cf8665.jpg) {: width="120" height="90"}
-![스마트디바이스0317_2](https://user-images.githubusercontent.com/69431814/231730277-56ea91aa-eb8d-4513-9d8d-fe698e664f82.jpg) {: width="120" height="90"}
+<img src = "https://user-images.githubusercontent.com/69431814/231729926-d9554534-a353-4a66-bf5b-2f2a58cf8665.jpg" width="480" height="360">
+<img src = "https://user-images.githubusercontent.com/69431814/231738480-dd0e259a-455a-418a-93a3-f09bd9a1e873.jpg" width="480" height="360"> <br>
 실제 회로연결 사진 <br><br>
+
 
 ***
 
