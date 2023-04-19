@@ -20,7 +20,8 @@
 ![실습코드](https://user-images.githubusercontent.com/69431814/233020810-d92683ce-b0da-4639-b3b6-e2b1e79f1849.JPG)<br>
 >  **코드 젤 윗 상단에 int LED_BUILTIN1 = 16;, int LED_BUILTIN1 = 17; 추가하기**
 > >  외부LED1을 16번 핀에, 외부LED2를 17번 핀에 연결했기 때문! <br>
->  **LED_BUILTIN1, LED_BUILTIN2에 HIGH,LOW 신호를 주는 코드 추가 **
+
+>  **LED_BUILTIN1, LED_BUILTIN2에 HIGH,LOW 신호를 주는 코드 추가하기**
 
 >  **좌상단의 "Upload"(→) 클릭 후, "connecting..." 이 뜰 때 보드의 BOOT버튼 누르기** <br><br>
 
