@@ -50,6 +50,7 @@ IoT 애플리케이션 개발 플랫폼으로, 빠르고 쉽게 IoT 기기에서
 
 
 ## 실행모습
+![dg](https://github.com/U-ji-ni/Smart_device_Training/assets/69431814/ea343f9c-b8a6-4a16-a478-cc1d3853b0e4)<br>
 
 
 # _**3. 실습 후 느낀점**_ <br>
