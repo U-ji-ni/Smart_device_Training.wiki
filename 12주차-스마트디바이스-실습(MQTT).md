@@ -50,61 +50,38 @@ MQTT 통신방식의 장점은 아래와 같다.<br>
 2. Arduino IDE에서 ESPMQTT 라이브러리 설치<br>
 <br>
 
-<img src = "(https://github.com/U-ji-ni/Smart_device_Training/assets/69431814/bb783a76-0beb-499b-9118-7ec3ca8e9ccc.jpg" width="600" height="450">
-<img src = "(https://github.com/U-ji-ni/Smart_device_Training/assets/69431814/5dc1fd49-574f-4e03-aba8-aa1bb0eb6ae8.jpg" width="600" height="450"><br>
+<img src = "https://github.com/U-ji-ni/Smart_device_Training/assets/69431814/af9f7f97-4ac4-4915-9500-0820c095d63d.jpg" width="600" height="450">
+<img src = "https://github.com/U-ji-ni/Smart_device_Training/assets/69431814/926ab132-7268-4732-add4-8b468feeb5f8.jpg" width="600" height="450"><br>
 3. 실습코드 작성<br>
 <br>
 
-![ff](https://github.com/U-ji-ni/Smart_device_Training/assets/69431814/fe11c785-4f7a-4896-9ef8-15d80d222510)<br>
+<img src = "https://github.com/U-ji-ni/Smart_device_Training/assets/69431814/fe11c785-4f7a-4896-9ef8-15d80d222510.jpg" width="480" height="360">
+<img src = "https://github.com/U-ji-ni/Smart_device_Training/assets/69431814/adfe6b41-23d1-4c1e-a5a2-90913e38621b.jpg" width="480" height="360"><br>
 4. 업로딩 후, 시리얼 모니터로 결과 확인<br>
+
 > 115200baud로 설정되어있는지 확인.<br>
-<Br>
+<br>
+<br>
+
+## MQTT 웹페이지에서 확인하기<br><br>
+<img src = "https://github.com/U-ji-ni/Smart_device_Training/assets/69431814/11d75d40-5e41-48e1-a2c2-87220e792fff.jpg" width="480" height="360">
+<img src = "https://github.com/U-ji-ni/Smart_device_Training/assets/69431814/f8cbb87f-0016-48cf-9a48-a1c3e713a792.jpg" width="480" height="360"><br>
+1. Subscription에서 Add new Topic Subscription 선택<br>
+
+> client.publish("변수이름", temp);/client.publish("변수이름", humid); Topic을 변수이름으로 변경<br>
+> QoS는 2로 설정 후 Subscribe 선택<br>
 
 
 ***
 
 
-## 노드연결과 설정<br>
-
-
-<img src = "https://github.com/U-ji-ni/Smart_device_Training/assets/69431814/0c2f3d30-a61a-4475-aa3b-514b244bf7da.jpg" width="600" height="450"><br>
-1. 사진과 같이 노드 연결<br>
-> network에서 http in, funtion에서 funtion, dashborad에서 text, common에서 debug<br>
-<br>
-
-<img src = "https://github.com/U-ji-ni/Smart_device_Training/assets/69431814/683c8255-8640-49ed-8e21-3911746d5633.jpg" width="320" height="240">
-<img src = "https://github.com/U-ji-ni/Smart_device_Training/assets/69431814/83ce7cfd-6ad9-40f8-b46b-8b0aac5b2791.jpg" width="320" height="240">
-<img src = "https://github.com/U-ji-ni/Smart_device_Training/assets/69431814/fccf43c7-ce12-4339-9b72-007024a51738.jpg" width="320" height="240"><br>
-2. 노드 설정 변경<br>
-
-> http in의 통신방식을 GET으로 설정, 접속할 주소에 update-sensor를 입력 <br>
-> Funtion은 입력하는 온도의 text값을 가져올 수 있도록 "msg.payload = msg.payload.temperature;" 입력 <br>
-> text는 Label로 출력할 형식 선택, value가 "msg.payload" 설정되어 있는지 확인 <br>
-<br>
-
-3. 내보내기를 눌러 완료<br><br>
-
-
-***
-
-
-## 실행모습<br>
-<img src = "https://github.com/U-ji-ni/Smart_device_Training/assets/69431814/396a6d8d-beba-495c-b43a-888ce27d011c.jpg" width="480" height="360">
-<img src = "https://github.com/U-ji-ni/Smart_device_Training/assets/69431814/29a32134-e166-4c53-b774-38dc5239d755.jpg" width="480" height="360"><br>
-1. cmd로 ipconfig를 통해 자신의 네트워크 ip를 확인.<br>
-
-> {자신의ip}:1880/{http in}?{text}={text에 들어갈 임의의 temperature 실수 값} 형식으로 작성하여 새탭에서 Node-Red에 연결<br>
-> 내가 작성한 링크 : _**192.168.0.109:1880/update-sensor?temperature=12.34**_ <br>
-<br>
-
-<img src = "https://github.com/U-ji-ni/Smart_device_Training/assets/69431814/cbea21e9-34c8-4336-82cc-cf865ebb2c1c.jpg" width="480" height="360">
-<img src = "https://github.com/U-ji-ni/Smart_device_Training/assets/69431814/d64716e6-4039-4d34-8e3a-d30f2895c2c6.jpg" width="480" height="360"><br>
-2. 디버그 창과 대시보드에서 실습결과를 확인<br>
-<br>
+## 실행모습 <br><br>
+![dfghj](https://github.com/U-ji-ni/Smart_device_Training/assets/69431814/05bf07b8-f0e5-4668-90d3-46debe2feb5e)<br>
+정상적으로 연결되어 값이 출력되는 모습을 확인
 
 
 ***
 
 
 # _**3. 실습 후 느낀점**_ <br>
-새탭에서 링크를 넣어도 디버그에 unfined라고 떠서 어떻게 해결해야할지 고민이였는데, 링크형식을 바꿔서 연결하니 해결되었다. 이번 실습을 통해 서버 통신에 대한 경험을 쌓은거 같아 좋다.
+가장 오래 붙들고 있었던 실습이였다. MQTT페이지로 값이 전송이 안되는 문제부터 자꾸 연결이 끊기는 등의 문제가 다수 있었지만, 열심히 찾아봐서 모두 해결하고 실행모습을 출력해서 뿌듯하다..
